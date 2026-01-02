@@ -1,0 +1,15 @@
+{
+  "name": "modern-audio-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=@modern-audio/core",
+    "test": "npm test --workspace=@modern-audio/core",
+    "clean": "npm run clean --workspace=@modern-audio/core"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}

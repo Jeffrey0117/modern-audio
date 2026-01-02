@@ -1,0 +1,55 @@
+{
+  "name": "@modern-audio/core",
+  "version": "1.0.0",
+  "description": "Modern audio utilities - WAV, PCM, MP3 processing in pure TypeScript",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./wav": {
+      "types": "./dist/wav/index.d.ts",
+      "import": "./dist/wav/index.js"
+    },
+    "./pcm": {
+      "types": "./dist/pcm/index.d.ts",
+      "import": "./dist/pcm/index.js"
+    },
+    "./mp3": {
+      "types": "./dist/mp3/index.d.ts",
+      "import": "./dist/mp3/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npx vitest run",
+    "test:watch": "npx vitest",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "keywords": [
+    "audio",
+    "wav",
+    "wave",
+    "pcm",
+    "mp3",
+    "sound",
+    "music"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}
